@@ -1,1 +1,1 @@
-deb [signed-by=/usr/share/keyrings/ppa_grpc-keyring.gpg] https://spvlakshmi.github.io/ppa_grpc_1_74_1 ./
+deb [signed-by=/usr/share/keyrings/ppa_grpc_1_75_0-keyring.gpg] https://gt-cs6200.github.io/ppa_grpc_1_75_0 ./
